@@ -1,3 +1,6 @@
+> **Applied AI portfolio project by Brent Oatis, MBA**
+> Building retrieval-augmented generation with FAISS for grounded, searchable knowledge workflows.
+
 # CST 618 – Week 7 RAG Assignment (Brent Oatis)
 
 ## Overview
